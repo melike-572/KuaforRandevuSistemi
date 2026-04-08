@@ -1,0 +1,90 @@
+﻿body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #fbc2eb, #a6c1ee); /* pembe → mor geçiş */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9');
+    background-size: cover;
+}
+input:focus {
+    outline: none;
+    border: 2px solid #ff6ec7;
+}
+table tr:hover {
+    background-color: #ffe0f0;
+}
+.header {
+    background: linear-gradient(to right, #ff6ec7, #a6c1ee);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+h2 {
+    text-align: center;
+    color: #fff;
+    padding: 20px 0;
+}
+
+form {
+    background-color: rgba(255, 255, 255, 0.8);
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #ff6ec7; /* canlı pembe */
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+}
+
+    button:hover {
+        background: #d4449f; /* tıklandığında koyu pembe */
+    }
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: rgba(255,255,255,0.9);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #ff6ec7;
+    color: #fff;
+}
+
+a {
+    color: #ff6ec7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+    a:hover {
+        text-decoration: underline;
+    }

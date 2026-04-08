@@ -1,0 +1,15 @@
+﻿<link rel="stylesheet" href="~/css/style.css" />
+
+<h2>🔐 Admin Giriş</h2>
+
+<form method="post">
+    <input type="text" name="username" placeholder="Kullanıcı adı" />
+    <input type="password" name="password" placeholder="Şifre" />
+
+    <button type="submit">Giriş Yap</button>
+</form>
+
+@if (ViewBag.Hata != null)
+{
+    <p style="color:red; text-align:center;">@ViewBag.Hata</p>
+}

@@ -1,0 +1,23 @@
+﻿@model List<Randevu>
+<link rel="stylesheet" href="~/css/style.css" />
+<h2>Randevular</h2>
+
+<a href="/Randevu/Ekle">Yeni Randevu</a>
+
+<table border="1">
+    <tr>
+        <th>Kullanıcı</th>
+        <th>Tarih</th>
+    </tr>
+
+    @foreach (var r in Model)
+    {
+        <tr>
+            <td>@r.KullaniciAdi</td>
+            <td>@r.Tarih</td>
+            <td>
+                <a href="/Randevu/Sil/@r.Id" onclick="return confirm('Silmek istediğinizden emin misiniz?');">Sil</a>
+            </td>
+        </tr>
+    }
+</table>

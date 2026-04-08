@@ -1,0 +1,23 @@
+﻿@model List<Randevu>
+<link rel="stylesheet" href="~/css/style.css" />
+
+<h2>👩‍💼 Admin Paneli</h2>
+
+<table>
+    <tr>
+        <th>Kullanıcı</th>
+        <th>Tarih</th>
+        <th>İşlem</th>
+    </tr>
+
+    @foreach (var r in Model)
+    {
+        <tr>
+            <td>@r.KullaniciAdi</td>
+            <td>@r.Tarih</td>
+            <td>
+                <a class="sil-btn" href="/Admin/Sil/@r.Id">Sil</a>
+            </td>
+        </tr>
+    }
+</table>
